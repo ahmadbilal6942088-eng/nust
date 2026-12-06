@@ -1,0 +1,2 @@
+CREATE POLICY "Approved bike photos readable" ON storage.objects FOR SELECT TO anon, authenticated
+USING (bucket_id = 'host-evidence' AND (storage.foldername(name))[2] = 'bikes' AND EXISTS (SELECT 1 FROM public.bikes b WHERE b.approval_status = 'approved' AND objects.name = ANY(b.bike_photo_paths)));

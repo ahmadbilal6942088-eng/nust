@@ -1,0 +1,32 @@
+# Current tasks
+- [x] Restrict payment verification to admin; add reasoned admin-reviewed cancellations with timer stop on approval.
+- [x] Add private renter student-card/CNIC verification and required phone onboarding; show accepted-chat phone numbers.
+- [x] Add reasoned owner/renter cancellation requests, show the booked timer duration, and preserve Messages/chat.
+- [x] Repair inspection video submission and show actual handover time, live remaining time and return steps — real inspection access verified; handover/return checked with a signed-in simulated booking, without modifying customer trips.
+- [x] Remove extra renter booking fee and show the 15% platform-share note; existing bookings retain their agreed totals.
+- [x] Fix renter terms visibility; tests and a simulated booking verify acceptance unlocks submission without creating a live reservation.
+- [x] Finish selected animated hostel cover; remove NUST logo and old cover photo.
+- [x] Change refundable security deposit to PKR 1,000.
+- [x] Add phone-friendly host bike photo uploads.
+- [x] Add private host ID/licence submissions and admin bike inspection approval before public listing.
+ See [x] Add moving line-art bikes to the cover lane animation.
+- [x] Rebuild the cover as a photo/map-free kinetic grid animation with moving road streaks and enter transitions (user rejected NUST map and hostel photo).
+- [ ] Verify signed-in private submissions, admin approval and revenue end-to-end — blocked: test sign-in permission declined.
+- [x] Replace the homepage cover with a map showing the NUST hostels.
+- [x] Resize hosts' uploaded bike photos for mobile and support multiple images per bike.
+- [x] Send hosts in-app notifications when their ID, licence, or bike photos are approved or need changes.- [x] Block the platform owner (admin) from booking bikes — DB trigger + disabled button.
+- [x] Messages list shows "Bike owner" for hosts who haven't set a profile name.
+- [x] Auto-compute booking end times: hourly = start + N hours, daily/weekend = 24h units (DB trigger + end_at).
+- [x] How it works: keep visible when signed in; rewrite example from host point of view; exclude renter safety fee.
+- [x] Rename weekend / multi-day tier label to Holidays
+- [x] Add dark mode toggle in header (ThemeProvider + boot script + header switch).
+- [x] Add optional profile photo upload in Settings and show it in the header.
+- [x] Preview the formal thank-you message for both host and renter in their own context.
+- [x] Reword front-page description line "From class to chai runs…".
+- [ ] Deliver the thank-you email automatically once a ride completes — send path is built and wired to the owner's "Bike received" tap; blocked on email domain setup.
+- [x] Thank-you mail sender identity — keep sending from the owner's address with the display name "CampusRide"; name and email removed from the message body.
+- [ ] Set up an email domain so app emails can actually be sent — user asked to start this now.
+- [x] Booking hours box: allow clearing and retyping the number
+- [ ] Simplify the site into a minimal MVP visual design.
+- [ ] Hide advanced MVP extras (360° videos, media/voice sharing, calls, avatars and nonessential promotion) while keeping browse, book, pay, text chat and ride completion working.
+- [x] Confirm hassaan12345nadeem@gmail.com is the sole admin; add admin-only revenue board with date filters.
