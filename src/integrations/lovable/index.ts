@@ -3,7 +3,11 @@
 import { createLovableAuth } from "@lovable.dev/cloud-auth-js";
 import type { OAuthProvider } from "@lovable.dev/cloud-auth-js";
 import { supabase } from "../supabase/client";
-const lovableAuth = createLovableAuth();
+// Google sign-in is brokered by the original Lovable-hosted site, because the
+// /~oauth route only exists on Lovable-hosted domains (404 on Vercel).
+const lovableAuth = createLovableAuth({
+  oauthBrokerUrl: "https://campusridenust.lovable.app/~oauth/initiate",
+});
 
 type SignInOptions = {
   redirect_uri?: string;
