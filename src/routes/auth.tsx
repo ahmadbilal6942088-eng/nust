@@ -73,9 +73,8 @@ function AuthPage() {
         </form>
       ) : (
         <>
-          <Button variant="outline" className="mt-6 w-full rounded-md" onClick={google}>Continue with Google</Button>
-          <div className="my-5 text-center text-xs text-muted-foreground">or</div>
-          <form onSubmit={submit} className="space-y-4">
+          {/* Google sign-in hidden: Lovable's OAuth broker only works on Lovable-hosted domains. */}
+          <form onSubmit={submit} className="mt-6 space-y-4">
             {mode === "up" && <div><Label htmlFor="name">Full name</Label><Input id="name" value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} /></div>}
             <div><Label htmlFor="email">Email</Label><Input id="email" type="email" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} /></div>
             <div><Label htmlFor="pw">Password</Label><Input id="pw" type="password" value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} /></div>
