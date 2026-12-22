@@ -4,6 +4,7 @@ import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { ArrowRight, MapPin, Search } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
+import { MeowButton } from "@/components/MeowButton";
 import { supabase } from "@/integrations/supabase/client";
 import { pkr } from "@/lib/format";
 import { useEvidenceUrls } from "@/lib/host-media";
@@ -49,6 +50,7 @@ function Index() {
         <div className="mt-6 flex flex-wrap gap-3">
           <Button onClick={() => document.getElementById("hostel-bikes")?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" })}>Browse bikes <ArrowRight /></Button>
           <Button variant="outline" asChild><Link to="/host">List your bike</Link></Button>
+          <MeowButton />
         </div>
         <p className="mt-5 text-xs text-muted-foreground">Verified hosts · Helmet included · Clear rental prices</p>
       </section>
